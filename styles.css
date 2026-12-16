@@ -794,6 +794,17 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.5rem); }
     max-width: 100%;
 }
 
+/* "Download" and "on the App Store" are separate items in the button's row,
+   so the gap meant for the Apple icon also landed between the two words.
+   Pull the label back by that gap and start it with an ordinary space. */
+.btn-label-full {
+    margin-left: calc(-1 * var(--space-sm));
+}
+
+.btn-label-full::before {
+    content: '\00a0';
+}
+
 .btn-hero svg {
     flex-shrink: 0;
 }
