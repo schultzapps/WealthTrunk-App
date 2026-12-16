@@ -12,6 +12,13 @@
   var appId = script && script.getAttribute('data-app-id');
   var appName = (script && script.getAttribute('data-app')) || 'unknown';
   if (!appId) { return; }
+  // Bind once per app per page. The help center renders its Download button,
+  // and this script tag with it, twice on article pages (header and mobile
+  // menu), and a classic script runs once per tag, so without this guard
+  // every click was counted twice.
+  var boundKey = '__appStoreTracking_' + appId;
+  if (window[boundKey]) { return; }
+  window[boundKey] = true;
   var selector = 'a[href*="apps.apple.com/app/id' + appId + '"]';
 
   document.addEventListener('click', function (e) {

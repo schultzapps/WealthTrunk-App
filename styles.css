@@ -499,7 +499,9 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.5rem); }
     display: inline-flex;
     align-items: center;
     gap: 0.3rem;
-    font-family: var(--font-display);
+    /* Same face as the plain nav links beside it (buttons don't inherit
+       the body font), so Tools doesn't read heavier than its neighbors. */
+    font-family: var(--font-body);
     font-size: 0.9375rem;
     font-weight: 500;
     color: var(--text-secondary);
@@ -1525,6 +1527,80 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.5rem); }
     font-size: 0.875rem;
     font-weight: 500;
     color: var(--text-muted);
+}
+
+/* ============================================
+   FAQ Section (home page; mirrored in its FAQPage JSON-LD)
+   ============================================ */
+.faq-section {
+    padding: var(--space-3xl) 0;
+}
+
+.faq-list {
+    max-width: 780px;
+    margin: 0 auto;
+    border-top: 1px solid var(--border-color-strong);
+}
+
+.faq-item {
+    border-bottom: 1px solid var(--border-color-strong);
+}
+
+.faq-question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+    padding: var(--space-md) 0;
+    font-size: 1.0625rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    cursor: pointer;
+    list-style: none;
+    transition: color var(--transition-base);
+}
+
+.faq-question::-webkit-details-marker {
+    display: none;
+}
+
+.faq-question::after {
+    content: "+";
+    flex-shrink: 0;
+    font-size: 1.5rem;
+    font-weight: 400;
+    line-height: 1;
+    color: var(--text-muted);
+    transition: color var(--transition-base);
+}
+
+.faq-question:hover,
+.faq-item[open] .faq-question {
+    color: var(--accent-primary);
+}
+
+.faq-item[open] .faq-question::after {
+    content: "\2212";
+    color: var(--accent-primary);
+}
+
+.faq-question:focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 2px;
+    border-radius: var(--radius-md);
+}
+
+.faq-answer {
+    color: var(--text-secondary);
+    font-size: 0.9375rem;
+    line-height: 1.7;
+    padding-bottom: var(--space-md);
+}
+
+.faq-answer a {
+    color: var(--accent-primary);
+    text-decoration: underline;
+    text-underline-offset: 2px;
 }
 
 /* ============================================

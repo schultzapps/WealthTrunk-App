@@ -81,6 +81,33 @@
     font-weight: 600;
 }
 
+/* Line under the lead: when the page was last updated.
+   Mirrored in the page's JSON-LD (dateModified). */
+.page-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.6rem;
+    margin-top: var(--space-md);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.page-meta > span + span::before {
+    content: '\00B7';
+    margin-right: 0.6rem;
+    opacity: 0.6;
+}
+
+.page-meta a {
+    color: var(--text-secondary);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.page-meta a:hover {
+    color: var(--accent-primary);
+}
+
 /* ============================================
    Calculator layout
    Results (chart + stats) beside the inputs on
@@ -788,6 +815,157 @@
 .tool-table td {
     color: var(--text-secondary);
     font-variant-numeric: tabular-nums;
+}
+
+/* Side-by-side account comparisons hold sentences, not numbers: give each
+   column room to read. Below the width where that fits, each row becomes
+   its own card, with every cell labeled by its column (data-label). */
+.tool-table--compare {
+    min-width: 680px;
+}
+
+.tool-table--compare td,
+.tool-table--compare tbody th {
+    vertical-align: top;
+}
+
+@media (max-width: 760px) {
+    .tool-table--compare,
+    .tool-table--compare tbody,
+    .tool-table--compare tr,
+    .tool-table--compare th,
+    .tool-table--compare td {
+        display: block;
+    }
+
+    .tool-table--compare {
+        min-width: 0;
+        background: none;
+        border: none;
+        border-radius: 0;
+        overflow: visible;
+    }
+
+    /* Column names move into each cell's label; keep the header row for
+       screen readers only. */
+    .tool-table--compare thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+
+    .tool-table--compare tbody tr {
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+    }
+
+    .tool-table--compare tbody tr + tr {
+        margin-top: var(--space-sm);
+    }
+
+    .tool-table--compare tbody th,
+    .tool-table--compare tbody tr:last-child th {
+        background: var(--bg-tertiary);
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .tool-table--compare td:last-child {
+        border-bottom: none;
+    }
+
+    .tool-table--compare td::before {
+        content: attr(data-label);
+        display: block;
+        margin-bottom: 0.15rem;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: var(--text-muted);
+    }
+
+    /* Collapsible cards (compare-table.js adds .is-collapsible): rows start
+       closed and open from their heading, matching the FAQ list. */
+    .tool-table--compare.is-collapsible tbody tr {
+        transition: border-color var(--transition-fast);
+    }
+
+    .tool-table--compare.is-collapsible tbody tr + tr {
+        margin-top: var(--space-md);
+    }
+
+    .tool-table--compare.is-collapsible tbody tr.is-open {
+        border-color: var(--border-color-strong);
+    }
+
+    .tool-table--compare.is-collapsible tbody th,
+    .tool-table--compare.is-collapsible tbody tr:last-child th {
+        position: relative;
+        padding: var(--space-md) calc(var(--space-lg) + 1.75rem) var(--space-md) var(--space-lg);
+        background: none;
+        border-bottom: none;
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .tool-table--compare.is-collapsible tbody tr.is-open th {
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .tool-table--compare.is-collapsible tbody th:focus-visible {
+        outline: 2px solid var(--accent-primary);
+        outline-offset: -2px;
+        border-radius: var(--radius-lg);
+    }
+
+    .tool-table--compare.is-collapsible tbody th::after {
+        content: '';
+        position: absolute;
+        right: var(--space-lg);
+        top: 50%;
+        width: 8px;
+        height: 8px;
+        border-right: 2px solid var(--accent-primary);
+        border-bottom: 2px solid var(--accent-primary);
+        transform: translateY(-75%) rotate(45deg);
+        transition: transform var(--transition-fast);
+    }
+
+    .tool-table--compare.is-collapsible tbody tr.is-open th::after {
+        transform: translateY(-25%) rotate(-135deg);
+    }
+
+    .tool-table--compare.is-collapsible tbody tr:not(.is-open) td {
+        display: none;
+    }
+
+    .tool-table--compare.is-collapsible td {
+        padding-left: var(--space-lg);
+        padding-right: var(--space-lg);
+    }
+}
+
+/* Number tables that can fit a phone screen if the cells tighten up,
+   rather than hiding their last column off to the side. */
+@media (max-width: 480px) {
+    .tool-table--fit {
+        min-width: 0;
+        font-size: 0.875rem;
+    }
+
+    .tool-table--fit th,
+    .tool-table--fit td {
+        padding: 0.65rem 0.6rem;
+    }
+
+    .tool-table--fit thead th {
+        font-size: 0.6875rem;
+    }
 }
 
 /* Numbered "how the math works" steps */

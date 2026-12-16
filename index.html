@@ -75,6 +75,68 @@
       }
     }
     </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://wealthtrunk.app/#organization",
+      "name": "WealthTrunk",
+      "url": "https://wealthtrunk.app/",
+      "logo": "https://wealthtrunk.app/images/appicon.png",
+      "description": "WealthTrunk makes a private, manual net worth tracker for households on iPhone, iPad, and Mac.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Atlanta",
+        "addressRegion": "GA",
+        "addressCountry": "US"
+      },
+      "sameAs": ["https://apps.apple.com/us/app/wealthtrunk-net-worth-tracker/id6748625363"]
+    }
+    </script>
+    <!-- FAQ (mirrors the visible FAQ section at #faq) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need to connect my bank accounts?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. WealthTrunk is a manual net worth tracker: you enter balances yourself, as often as you like. There are no bank logins, no account to create, and no third-party aggregator with access to your money, so there are no broken connections leaving gaps in your history." }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is my data stored?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Encrypted in your own iCloud account, and synced across your iPhone, iPad, and Mac with Apple's CloudKit. There's no sign-up and no WealthTrunk server holding your finances. You can lock the app with Face ID and hide amounts on screen." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is WealthTrunk free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "WealthTrunk is free to download and track up to 10 accounts. WealthTrunk Pro adds unlimited accounts, holdings with live prices, scenarios that project your net worth through retirement, more dashboard cards, and custom PDF statements. Pro is shared with up to five family members through Apple Family Sharing." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I track my whole family's net worth?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Add a profile for you, your partner, and each child, then assign every account to its owner, or mark it joint. Filter to one person or see the whole household together, and export a PDF net worth statement to share." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with other currencies?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Pick a default currency for your totals, and give any account its own currency, like a pension in pounds or savings in euros. Exchange rates update daily and are saved on your device, so conversions still work offline." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I import my net worth spreadsheet?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Fill in the CSV templates to create accounts in bulk and backfill past balances, then import them in the app. You can export everything to CSV whenever you like." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I calculate my net worth?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Add up everything you own (cash, investments, retirement accounts, your home, and other property) and subtract everything you owe (mortgage, loans, and credit card balances). The free net worth calculator does it in a couple of minutes, and you can export the result straight into the app." }
+        }
+      ]
+    }
+    </script>
 </head>
 <body>
     <!-- Navigation -->
@@ -477,6 +539,45 @@
         </div>
     </section>
 
+    <!-- FAQ — mirrored in the FAQPage JSON-LD in the head -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+            </div>
+            <div class="faq-list">
+                <details class="faq-item" open>
+                    <summary class="faq-question">Do I need to connect my bank accounts?</summary>
+                    <p class="faq-answer">No. WealthTrunk is a manual net worth tracker: you enter balances yourself, as often as you like. There are no bank logins, no account to create, and no third-party aggregator with access to your money, so there are no broken connections leaving gaps in your history.</p>
+                </details>
+                <details class="faq-item">
+                    <summary class="faq-question">Where is my data stored?</summary>
+                    <p class="faq-answer">Encrypted in your own iCloud account, and synced across your iPhone, iPad, and Mac with Apple's CloudKit. There's no sign-up and no WealthTrunk server holding your finances. You can lock the app with Face ID and hide amounts on screen.</p>
+                </details>
+                <details class="faq-item">
+                    <summary class="faq-question">Is WealthTrunk free?</summary>
+                    <p class="faq-answer">WealthTrunk is free to download and track up to 10 accounts. WealthTrunk Pro adds unlimited accounts, holdings with live prices, scenarios that project your net worth through retirement, more dashboard cards, and custom PDF statements. Pro is shared with up to five family members through Apple Family Sharing.</p>
+                </details>
+                <details class="faq-item">
+                    <summary class="faq-question">Can I track my whole family's net worth?</summary>
+                    <p class="faq-answer">Yes. Add a profile for you, your partner, and each child, then assign every account to its owner, or mark it joint. Filter to one person or see the whole household together, and export a PDF net worth statement to share.</p>
+                </details>
+                <details class="faq-item">
+                    <summary class="faq-question">Does it work with other currencies?</summary>
+                    <p class="faq-answer">Yes. Pick a default currency for your totals, and give any account its own currency, like a pension in pounds or savings in euros. Exchange rates update daily and are saved on your device, so conversions still work offline.</p>
+                </details>
+                <details class="faq-item">
+                    <summary class="faq-question">Can I import my net worth spreadsheet?</summary>
+                    <p class="faq-answer">Yes. Fill in the <a href="csv-templates.html">CSV templates</a> to create accounts in bulk and backfill past balances, then import them in the app. You can export everything to CSV whenever you like.</p>
+                </details>
+                <details class="faq-item">
+                    <summary class="faq-question">How do I calculate my net worth?</summary>
+                    <p class="faq-answer">Add up everything you own (cash, investments, retirement accounts, your home, and other property) and subtract everything you owe (mortgage, loans, and credit card balances). The free <a href="net-worth-calculator.html">net worth calculator</a> does it in a couple of minutes, and you can export the result straight into the app.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
     <!-- CTA — shared across every page -->
     <section id="download" class="cta-section">
         <div class="container">
@@ -564,7 +665,7 @@
                     <ul>
                         <li><a href="help/">Help Center</a></li>
                         <li><a href="https://wealthtrunk.userjot.com/">Suggest Feature</a></li>
-                        <li><a href="#" id="contact-link">Contact Us</a></li>
+                        <li><a href="help/#contact" id="contact-link">Contact Us</a></li>
                         <li><a href="press-kit.html">Press Kit</a></li>
                     </ul>
                 </div>

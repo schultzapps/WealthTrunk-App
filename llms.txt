@@ -1,0 +1,31 @@
+# WealthTrunk
+
+> WealthTrunk is a private, manual net worth tracker for households on iPhone, iPad, and Mac. You enter balances yourself rather than linking bank logins, so history never breaks and no third party has access to your accounts. It tracks every account by owner (you, a partner, and dependents), with net worth charts, projections, goals, holdings with live prices, multiple currencies, widgets, CSV import and export, and PDF net worth statements. Data is stored encrypted in the user's own iCloud account: there's no sign-up and no company server. Free to download with up to 10 accounts; an optional WealthTrunk Pro subscription removes the limit and adds holdings, retirement scenarios, and more dashboard cards. Made by an independent developer in Atlanta, GA.
+
+## Free financial calculators
+
+- [Net Worth Calculator](https://wealthtrunk.app/net-worth-calculator.html): add up assets and debts to get your net worth, then export the result into the app.
+- [Pension Lump Sum Calculator](https://wealthtrunk.app/pension-value-calculator.html): what a monthly pension is worth as a lump sum today, lump sum vs annuity, whether to take a pension buyout, how the discount rate works, and commuted value.
+- [Kids Investing & College Savings Calculator](https://wealthtrunk.app/kids-savings-calculator.html): what saving monthly for a child grows to by 18, worked examples by starting age, and a 529 vs UTMA vs Trump Account comparison, including the $1,000 government deposit for kids born 2025–2028.
+- [Investment Calculator](https://wealthtrunk.app/investment-calculator.html): what a starting balance and a monthly contribution could grow to, in today's money.
+- [Debt Paydown Calculator](https://wealthtrunk.app/debt-paydown-calculator.html): the month a loan or card will be paid off, and what an extra payment changes.
+- [CSV Templates](https://wealthtrunk.app/csv-templates.html): spreadsheet templates for bulk-importing accounts and past balances.
+- [All tools](https://wealthtrunk.app/tools.html)
+
+## Help Center
+
+- [Help Center home](https://wealthtrunk.app/help/): guides for WealthTrunk on iPhone, iPad, and Mac.
+- [Welcome to WealthTrunk](https://wealthtrunk.app/help/getting-started/welcome/): what the app is, how manual tracking works, and where data lives.
+- [Recording balances](https://wealthtrunk.app/help/accounts/recording-balances/): updating balances to build a net worth history.
+- [Family profiles](https://wealthtrunk.app/help/family/family-profiles/): tracking finances for yourself, a partner, and dependents.
+- [Scenarios](https://wealthtrunk.app/help/scenarios/): projecting net worth through retirement and life events.
+- [PDF statements](https://wealthtrunk.app/help/dashboard/pdf-statements/): creating a net worth statement to share with family or an advisor.
+- [Privacy & security](https://wealthtrunk.app/help/data/privacy/): where data is stored, locking the app, and deleting data.
+- [WealthTrunk Pro](https://wealthtrunk.app/help/subscription/wealthtrunk-pro/): what Pro adds and how Family Sharing works.
+
+## About
+
+- [WealthTrunk on the App Store](https://apps.apple.com/us/app/wealthtrunk-net-worth-tracker/id6748625363)
+- [Release notes](https://wealthtrunk.app/release-notes.html)
+- [Press kit](https://wealthtrunk.app/press-kit.html)
+- [Privacy Policy](https://wealthtrunk.app/Privacy_Policy.html)
