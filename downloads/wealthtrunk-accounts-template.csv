@@ -26,7 +26,7 @@
 # AccountCurrency is optional. Use 3-letter ISO code: USD EUR GBP etc. Leave blank to use your default currency.
 # LogoDomain is optional. DO NOT manually enter values - only copy from exported data. The app will reconstruct the account logo.
 # Owners is recommended to leave blank. Matching existing names (or 'Joint') will assign directly. Failed matches will require a manual review.
-# All imports without an owner assigned will be listed under 'Pending Imports' for your review.
+# All imports without an owner assigned will be listed under 'Import Pending' for your review.
 #
 ID,Nickname,BankName,AccountType,TaxStatus,IsClosed,InProjection,MonthlyContribution,ContributionGrowthRate,ReturnRate,LoanRate,MonthlyPayment,Note,CurrentBalance,BalanceDate,AccountCurrency,LogoDomain,Owners
 ,Sample Asset,Chase,Checking,After-Tax,FALSE,TRUE,0,0,0.07,0.045,0,I pay my bills from this account,1500,,,chase.com,Michael
