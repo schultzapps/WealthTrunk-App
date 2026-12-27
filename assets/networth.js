@@ -9,9 +9,10 @@
      - blank lines and '#' comments are skipped, so the
        instructional preamble is safe to include
      - columns are resolved BY HEADER NAME, not position
-     - NO COMMAS in any field — the parser splits naively on ','
+     - NO COMMAS in any field — older app versions split on
+       every ',' even inside quotes
      - liabilities carry negative balances
-     - CurrentBalance must parse as a Double or the row is dropped
+     - every number must parse as a Double or the file is rejected
    ============================================================ */
 (function () {
     'use strict';
@@ -22,7 +23,7 @@
        so these strings must stay in sync. */
     var ASSET_TYPES = [
         { group: 'Cash', types: ['Checking', 'Savings', 'High Yield Savings', 'Money Market', 'Cash'] },
-        { group: 'Investments', types: ['Brokerage', 'Retirement', 'HSA', 'Crypto', 'Trust Account', 'ESPP', 'Private Equity'] },
+        { group: 'Investments', types: ['Brokerage', 'Retirement', 'HSA', 'Crypto', 'Trust Account', 'ESPP', 'Private Equity', 'Precious Metals'] },
         { group: 'Property', types: ['Real Estate', 'Vehicle', 'Collectibles'] },
         { group: 'Education', types: ['529 Education', 'Coverdell ESA'] },
         { group: 'Custodial', types: ['UTMA/UGMA', 'Custodial Brokerage'] },
@@ -106,9 +107,9 @@
     var groupFmt = window.WTCurrency.group;
     function money(v) { return window.WTCurrency.format(Math.abs(v) < 0.5 ? 0 : v); }
 
-    /* The parser splits rows on ',' with no quote handling, so a comma in any
-       field would shift every later column. Strip them (plus newlines) rather
-       than quoting, which the parser also wouldn't understand. */
+    /* Older app versions split rows on ',' with no quote handling, so a
+       comma in any field would shift every later column. Strip them (plus
+       newlines) rather than quoting, so the file imports in every version. */
     function csvSafe(text) {
         return String(text == null ? '' : text)
             .replace(/[",\r\n]/g, ' ')
@@ -385,7 +386,11 @@
            CSV export
            ------------------------------------------------------------ */
         function buildCSV() {
-            var today = new Date().toISOString().slice(0, 10);
+            // Local, not toISOString(): UTC is already tomorrow on a US evening.
+            var now = new Date();
+            var today = now.getFullYear() + '-' +
+                String(now.getMonth() + 1).padStart(2, '0') + '-' +
+                String(now.getDate()).padStart(2, '0');
             var lines = [
                 '# WealthTrunk account import — generated ' + today +
                     ' by wealthtrunk.app/net-worth-calculator.html',
