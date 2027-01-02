@@ -1,10 +1,10 @@
 ---
 title: Linked vs. Manual
-description: How the two projection types differ, and which to choose for the plan you're modeling.
+description: How the two forecast types differ, and which to choose for the plan you're modeling.
 sidebar:
   order: 2
 ---
-Every scenario has a **Projection Type**: **Linked** or **Manual**. Change it any time in **Edit → Projection Type**, or tap **Learn More...** there to read about both in the app.
+Every scenario has a **Forecast Type**: **Linked** or **Manual**. Change it any time in **Edit → Forecast Type**, or tap **Learn More...** there to read about both in the app.
 
 ## The difference
 

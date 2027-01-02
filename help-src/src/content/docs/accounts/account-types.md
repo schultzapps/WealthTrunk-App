@@ -41,4 +41,4 @@ Create one from the **Account Type** picker or **Settings â†’ Custom Accounts â†
 
 ## Pensions and annuities
 
-Enter the lump-sum value if you have one. Otherwise, tap **f(x)** in the toolbar to open the **Future Income Calculator**, then **Apply**. Future Income counts toward net worth but isn't projected.
+Enter the lump-sum value if you have one. Otherwise, tap **f(x)** in the toolbar to open the **Future Income Calculator**, then **Apply**. Future Income counts toward net worth but isn't forecast.

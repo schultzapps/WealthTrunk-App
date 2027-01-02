@@ -6,7 +6,7 @@ sidebar:
 ---
 ## Default currency
 
-**Settings → Currency**. Totals, charts, goals, and projections all show in this currency.
+**Settings → Currency**. Totals, charts, goals, and forecasts all show in this currency.
 
 **System Default** is on to start, using your device's region. Turn it off to pick any currency.
 

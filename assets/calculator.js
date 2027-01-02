@@ -872,7 +872,7 @@
                 if (scrubYear === null) {
                     resultCaptionEl.textContent = isKids
                         ? 'Saved by age ' + state.targetAge
-                        : 'Projected Balance';
+                        : 'Forecasted Balance';
                 } else {
                     resultCaptionEl.textContent = isKids
                         ? 'At age ' + (state.childAge + scrubYear)

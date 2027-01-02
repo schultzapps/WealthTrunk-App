@@ -23,7 +23,7 @@ For Savings goals, tap a linked account to count only a percentage of it. Useful
 
 ## Target dates
 
-With a **Target Date**, the goal shows a **Projected Date** and roughly how much more per month you'd need.
+With a **Target Date**, the goal shows an **Estimated Date** and roughly how much more per month you'd need.
 
 ## More
 

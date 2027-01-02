@@ -13,18 +13,18 @@ Tap the **umbrella** button at the top of a scenario.
 
 The chart updates as you change them.
 
-Setting a retirement age to **Retired** means that person has already stopped working. Once everyone in the scenario is retired, the projection runs 40 years and account contributions keep applying.
+Setting a retirement age to **Retired** means that person has already stopped working. Once everyone in the scenario is retired, the forecast runs 40 years and account contributions keep applying.
 
 On a [primary scenario](/help/scenarios/#primary-scenario), retirement ages are also saved to each profile. Other scenarios keep their own ages and leave your profiles alone. Life expectancy always stays in the scenario and is never written to a profile.
 
 ## Edit settings
 
-Tap **Edit** to change the assumptions behind the projection.
+Tap **Edit** to change the assumptions behind the forecast.
 
 | Setting | What it does |
 | --- | --- |
 | **Scenario Name** and note | Name the scenario. The note shows only here. |
-| **Projection Type** | [Linked or Manual](/help/scenarios/linked-vs-manual/) |
+| **Forecast Type** | [Linked or Manual](/help/scenarios/linked-vs-manual/) |
 | **Inflation Rate** | How fast prices rise in this scenario |
 | **Expected Return** | **Manual only.** The one return your whole net worth grows at. Starts at your accounts' average by balance. |
 | **Return During Drawdown** | What your money earns once retired |
@@ -50,7 +50,7 @@ Many people shift to safer investments in retirement, so their return drops. In 
 
 ### Tax on Withdrawals
 
-Spending in retirement comes out of savings, and some of each withdrawal goes to tax. Set your average rate, up to 50%, and the projection withdraws extra to cover it. Buying or selling a home isn't taxed this way, since those swap one asset for cash.
+Spending in retirement comes out of savings, and some of each withdrawal goes to tax. Set your average rate, up to 50%, and the forecast withdraws extra to cover it. Buying or selling a home isn't taxed this way, since those swap one asset for cash.
 
 This is a single average rate, not a tax model. Pick a rate that blends your account types: higher when most savings are in traditional retirement accounts, lower when they're in Roth or taxable accounts. See [tax statuses](/help/accounts/tax-types/).
 

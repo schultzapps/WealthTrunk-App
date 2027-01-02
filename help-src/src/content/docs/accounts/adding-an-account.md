@@ -24,11 +24,11 @@ Tap the logo next to the institution name to choose a different one:
 
 To remove it, tap the logo → **Delete**.
 
-## Projection details
+## Forecast details
 
 - **Assets:** **Expected Return** and **Monthly Contribution**
 - **Liabilities:** **Loan Rate (APR)** and **Monthly Payment**
-- **Include In Projections:** turn off to leave the account out
+- **Include in Forecasts:** turn off to leave the account out
 
 You can also set a **Nickname**, **Currency**, **Notes**, and a logo or emoji.
 
@@ -38,4 +38,4 @@ You can also set a **Nickname**, **Currency**, **Notes**, and a logo or emoji.
 
 ## Closing an account
 
-Open it → **Edit** → **Close** → **Close Account**. The balance becomes 0 and it's left out of projections, but its history stays. To reopen it, choose **Show Closed Accounts** from the **•••** menu, open it, and tap **Edit** → **Reopen**.
+Open it → **Edit** → **Close** → **Close Account**. The balance becomes 0 and it's left out of forecasts, but its history stays. To reopen it, choose **Show Closed Accounts** from the **•••** menu, open it, and tap **Edit** → **Reopen**.

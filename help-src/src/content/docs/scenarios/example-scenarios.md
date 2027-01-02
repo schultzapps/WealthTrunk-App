@@ -1,10 +1,10 @@
 ---
 title: Example scenarios
-description: Step-by-step ways to model retirement, a sabbatical, an inheritance, college, and more, and which projection type to use.
+description: Step-by-step ways to model retirement, a sabbatical, an inheritance, college, and more, and which forecast type to use.
 sidebar:
   order: 7
 ---
-Each plan below says which [projection type](/help/scenarios/linked-vs-manual/) fits best. For anything about homes, see [Homes and moves](/help/scenarios/homes-and-moves/).
+Each plan below says which [forecast type](/help/scenarios/linked-vs-manual/) fits best. For anything about homes, see [Homes and moves](/help/scenarios/homes-and-moves/).
 
 :::tip
 Use **Duplicate** to try variations. Keep your base plan, copy it, change one thing, and compare the **ending value** and **Alerts**. Sort scenarios by **Ending Value** to rank them.
@@ -41,7 +41,7 @@ If retiring early, add **Health Care** spending that starts at retirement and **
 
 **Use Manual.** A sabbatical pauses your income for a stretch, then it resumes. Contributions in Linked can't pause on a date, so Manual shows it accurately.
 
-1. **Edit → Projection Type → Manual**.
+1. **Edit → Forecast Type → Manual**.
 2. On **Income**, add your **Salary**. Set it to **End** **On a Date…** when the break begins.
 3. Add a second **Salary** that **Starts** **On a Date…** when you return (perhaps at a new amount) and **Ends** at **Retires**.
 4. On **Spending**, add today's monthly spending, **Starts** **Now** and ending at retirement. Add retirement spending starting at **Retires**.
@@ -96,7 +96,7 @@ The money is added to your savings and grows with them. If you're unsure of the 
 
 ## Already retired
 
-Set **Retirement Age** to **Retired**. The projection runs 40 years, and your accounts' contributions continue to apply. Add your spending and any pension or Social Security.
+Set **Retirement Age** to **Retired**. The forecast runs 40 years, and your accounts' contributions continue to apply. Add your spending and any pension or Social Security.
 
 ## Tips for reliable results
 
