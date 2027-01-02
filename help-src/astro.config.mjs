@@ -56,7 +56,7 @@ export default defineConfig({
 				{ label: 'Getting Started', items: [{ autogenerate: { directory: 'getting-started' } }] },
 				{ label: 'Dashboard', items: [{ autogenerate: { directory: 'dashboard' } }] },
 				{ label: 'Accounts & Balances', items: [{ autogenerate: { directory: 'accounts' } }] },
-				{ label: 'Account Projections', items: [{ autogenerate: { directory: 'projections' } }] },
+				{ label: 'Account Forecasts', items: [{ autogenerate: { directory: 'projections' } }] },
 				{ label: 'Account Holdings', items: [{ autogenerate: { directory: 'holdings' } }] },
 				{ label: 'Goals', items: [{ autogenerate: { directory: 'goals' } }] },
 				{ label: 'Scenarios', items: [{ autogenerate: { directory: 'scenarios' } }] },

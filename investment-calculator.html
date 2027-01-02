@@ -49,7 +49,7 @@
       "applicationCategory": "FinanceApplication",
       "browserRequirements": "Requires JavaScript",
       "operatingSystem": "Any",
-      "description": "Free calculator that projects the growth of a starting balance plus monthly contributions, separating what you contribute from what the market adds.",
+      "description": "Free calculator that forecasts the growth of a starting balance plus monthly contributions, separating what you contribute from what the market adds.",
       "isAccessibleForFree": true,
       "offers": {
         "@type": "Offer",
@@ -99,7 +99,7 @@
           "name": "How is the growth calculated?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Month by month. Each month your balance grows by one month's worth of your annual return — (1 + rate)^(1/12) − 1 — and then your contribution is added. That's the same order the WealthTrunk app uses, so the projection here matches what you'll see in the app for the same inputs."
+            "text": "Month by month. Each month your balance grows by one month's worth of your annual return — (1 + rate)^(1/12) − 1 — and then your contribution is added. That's the same order the WealthTrunk app uses, so the forecast here matches what you'll see in the app for the same inputs."
           }
         },
         {
@@ -107,7 +107,7 @@
           "name": "Are the results adjusted for inflation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. The inflation slider converts your nominal return into a real return using the Fisher equation — real = (1 + nominal) ÷ (1 + inflation) − 1 — and the projection compounds at that real rate. A 10% return with 2.5% inflation compounds at roughly 7.3%, so the balance is in today's purchasing power. Set inflation to 0% to see future dollars instead."
+            "text": "Yes. The inflation slider converts your nominal return into a real return using the Fisher equation — real = (1 + nominal) ÷ (1 + inflation) − 1 — and the forecast compounds at that real rate. A 10% return with 2.5% inflation compounds at roughly 7.3%, so the balance is in today's purchasing power. Set inflation to 0% to see future dollars instead."
           }
         },
         {
@@ -207,7 +207,7 @@
                 <h1>Investment Calculator</h1>
                 <p class="lead">
                     See what a starting balance and a monthly habit turn into over time. This is the
-                    same compound-growth engine that powers projections inside the
+                    same compound-growth engine that powers forecasts inside the
                     <a href="index.html">WealthTrunk app</a>.
                 </p>
             </header>
@@ -219,9 +219,9 @@
                     <div class="result-card">
                         <div class="result-head">
                             <div class="result-value" id="result-value">$0</div>
-                            <div class="result-caption" id="result-caption">Projected Balance</div>
+                            <div class="result-caption" id="result-caption">Forecasted Balance</div>
                         </div>
-                        <div class="chart-wrap" role="group" aria-label="Projection over time. Drag or use the arrow keys to read a single point.">
+                        <div class="chart-wrap" role="group" aria-label="Forecast over time. Drag or use the arrow keys to read a single point.">
                             <svg class="chart-svg" id="calc-chart" preserveAspectRatio="none" aria-hidden="true"></svg>
                         </div>
                         <div class="chart-axis">
@@ -229,7 +229,7 @@
                             <span id="axis-end">Year 20</span>
                         </div>
                         <div class="chart-legend">
-                            <span class="legend-item"><span class="legend-swatch"></span>Projected balance</span>
+                            <span class="legend-item"><span class="legend-swatch"></span>Forecasted balance</span>
                             <span class="legend-item"><span class="legend-swatch dashed"></span>Contributions</span>
                         </div>
                     </div>
@@ -317,7 +317,7 @@
 
             <!-- Inline CTA -->
             <div class="inline-cta">
-                <p><strong>A projection is only as good as your real numbers.</strong> WealthTrunk tracks every account you own, projects them together, and shows your whole net worth in one place.</p>
+                <p><strong>A forecast is only as good as your real numbers.</strong> WealthTrunk tracks every account you own, forecasts them together, and shows your whole net worth in one place.</p>
                 <a href="https://apps.apple.com/app/id6748625363?pt=127982700&amp;ct=wt_tools_investment_inline&amp;mt=8" class="btn btn-primary" data-download-location="wt_tools_investment_inline">Try the app<svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" d="M6.009 8c.036-2.48.22-3.885 1.163-4.828C8.343 2 10.229 2 14 2s5.657 0 6.828 1.172S22 6.229 22 10v4c0 3.771 0 5.657-1.172 6.828S17.772 22 14 22h-2"/><path d="M2 14.5c0-1.405 0-2.107.337-2.611a2 2 0 0 1 .552-.552C3.393 11 4.096 11 5.5 11s2.107 0 2.611.337a2 2 0 0 1 .552.552C9 12.393 9 13.096 9 14.5v4c0 1.404 0 2.107-.337 2.611a2 2 0 0 1-.552.552C7.607 22 6.904 22 5.5 22s-2.107 0-2.611-.337a2 2 0 0 1-.552-.552C2 20.607 2 19.904 2 18.5z"/><path stroke-linecap="round" d="M17 19h-5"/></g></svg></a>
             </div>
 
@@ -380,11 +380,11 @@
                 <div class="tool-faq">
                     <details open>
                         <summary>How is the growth calculated?</summary>
-                        <p>Month by month. Each month your balance grows by one month's worth of your annual return — (1 + rate)^(1/12) − 1 — and then your contribution is added. That's the same order the WealthTrunk app uses, so the projection here matches what you'll see in the app for the same inputs.</p>
+                        <p>Month by month. Each month your balance grows by one month's worth of your annual return — (1 + rate)^(1/12) − 1 — and then your contribution is added. That's the same order the WealthTrunk app uses, so the forecast here matches what you'll see in the app for the same inputs.</p>
                     </details>
                     <details>
                         <summary>Are the results adjusted for inflation?</summary>
-                        <p>Yes. The inflation slider converts your nominal return into a real return using the Fisher equation — real = (1 + nominal) ÷ (1 + inflation) − 1 — and the projection compounds at that real rate. A 10% return with 2.5% inflation compounds at roughly 7.3%, so the balance is in today's purchasing power. Set inflation to 0% to see future dollars instead.</p>
+                        <p>Yes. The inflation slider converts your nominal return into a real return using the Fisher equation — real = (1 + nominal) ÷ (1 + inflation) − 1 — and the forecast compounds at that real rate. A 10% return with 2.5% inflation compounds at roughly 7.3%, so the balance is in today's purchasing power. Set inflation to 0% to see future dollars instead.</p>
                     </details>
                     <details>
                         <summary>What does the contribution growth setting do?</summary>

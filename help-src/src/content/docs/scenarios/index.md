@@ -1,6 +1,6 @@
 ---
 title: Scenarios
-description: Project your net worth through retirement and life events to see whether your money lasts.
+description: Forecast your net worth through retirement and life events to see whether your money lasts.
 sidebar:
   order: 1
 ---
@@ -8,7 +8,7 @@ sidebar:
 Scenarios are one of the last features to explore. They're only as good as the picture they start from, so first add all your accounts, debts, and [balances](/help/accounts/recording-balances/) to build a complete net worth. Then come back to plan.
 :::
 
-A scenario is a "what if" plan built on your real accounts. It projects your net worth from today through **life expectancy**, spending down your savings once you retire, so you can see whether your money lasts. Try retiring earlier, taking a sabbatical, buying a home, or receiving an inheritance, and compare the results.
+A scenario is a "what if" plan built on your real accounts. It forecasts your net worth from today through **life expectancy**, spending down your savings once you retire, so you can see whether your money lasts. Try retiring earlier, taking a sabbatical, buying a home, or receiving an inheritance, and compare the results.
 
 Scenarios never change your real accounts. They're assumptions layered on top of them, so your balances stay up to date as you record them.
 
@@ -21,7 +21,7 @@ Scenarios are part of [WealthTrunk Pro](/help/subscription/wealthtrunk-pro/).
 - **iPhone:** the **Planner** tab has **Goals** and **Scenarios** pages.
 - **iPad and Mac:** **Scenarios** is its own tab, with your list beside the selected scenario.
 
-Scenarios build on your accounts, so add your savings, investments, and debts first. A person needs at least one asset included in projections, and one liquid asset like cash or investments, before you can plan for them.
+Scenarios build on your accounts, so add your savings, investments, and debts first. A person needs at least one asset included in forecasts, and one liquid asset like cash or investments, before you can plan for them.
 
 ## Creating a scenario
 
@@ -36,7 +36,7 @@ A new scenario starts with:
 - Your current **Retirement Age** and a **Life Expectancy** of 85 (or a year past retirement, if later). Dependents plan to 25.
 - A **Living Expenses** spending that begins at retirement, if you've set **Monthly Spending** in your [FIRE settings](/help/projections/net-worth-projections/#fire).
 - The app's inflation rate, or 3% if **Show in Today's Money** is off.
-- The **Linked** projection type. See [Linked vs. Manual](/help/scenarios/linked-vs-manual/).
+- The **Linked** forecast type. See [Linked vs. Manual](/help/scenarios/linked-vs-manual/).
 
 ## The scenario screen
 
@@ -49,7 +49,7 @@ From top to bottom:
 Along the top:
 
 - The **umbrella** button opens the **Timeline**: retirement ages and life expectancy. See [Timeline and assumptions](/help/scenarios/timeline-and-assumptions/).
-- **Edit** opens the name, **Projection Type**, inflation, returns, tax, and note.
+- **Edit** opens the name, **Forecast Type**, inflation, returns, tax, and note.
 
 ## Primary scenario
 
@@ -57,9 +57,9 @@ One scenario per person (or couple) can be **Primary**, marked with a gold umbre
 
 A primary scenario:
 
-- Extends the Dashboard's [**Balance Projection**](/help/projections/net-worth-projections/) through retirement and spending, when its people are the ones selected
+- Extends the Dashboard's [**Balance Forecast**](/help/projections/net-worth-projections/) through retirement and spending, when its people are the ones selected
 - Sets each person's **Retirement Age** in their profile. Changing the age in the scenario changes the profile.
-- Drives the projection chart in your [PDF statement](/help/dashboard/pdf-statements/)
+- Drives the forecast chart in your [PDF statement](/help/dashboard/pdf-statements/)
 
 Use **Make Primary** or **Remove Primary** from the scenario's menu (long press or **•••**) or from the Timeline. Other scenarios keep their own ages, so you can compare freely without touching your profile.
 

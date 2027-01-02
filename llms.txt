@@ -1,6 +1,6 @@
 # WealthTrunk
 
-> WealthTrunk is a private, manual net worth tracker for households on iPhone, iPad, and Mac. You enter balances yourself rather than linking bank logins, so history never breaks and no third party has access to your accounts. It tracks every account by owner (you, a partner, and dependents), with net worth charts, projections, goals, holdings with live prices, multiple currencies, widgets, CSV import and export, and PDF net worth statements. Data is stored encrypted in the user's own iCloud account: there's no sign-up and no company server. Free to download with up to 10 accounts; an optional WealthTrunk Pro subscription removes the limit and adds holdings, retirement scenarios, and more dashboard cards. Made by an independent developer in Atlanta, GA.
+> WealthTrunk is a private, manual net worth tracker for households on iPhone, iPad, and Mac. You enter balances yourself rather than linking bank logins, so history never breaks and no third party has access to your accounts. It tracks every account by owner (you, a partner, and dependents), with net worth charts, forecasts, goals, holdings with live prices, multiple currencies, widgets, CSV import and export, and PDF net worth statements. Data is stored encrypted in the user's own iCloud account: there's no sign-up and no company server. Free to download with up to 10 accounts; an optional WealthTrunk Pro subscription removes the limit and adds holdings, retirement scenarios, and more dashboard cards. Made by an independent developer in Atlanta, GA.
 
 ## Free financial calculators
 
@@ -18,7 +18,7 @@
 - [Welcome to WealthTrunk](https://wealthtrunk.app/help/getting-started/welcome/): what the app is, how manual tracking works, and where data lives.
 - [Recording balances](https://wealthtrunk.app/help/accounts/recording-balances/): updating balances to build a net worth history.
 - [Family profiles](https://wealthtrunk.app/help/family/family-profiles/): tracking finances for yourself, a partner, and dependents.
-- [Scenarios](https://wealthtrunk.app/help/scenarios/): projecting net worth through retirement and life events.
+- [Scenarios](https://wealthtrunk.app/help/scenarios/): forecasting net worth through retirement and life events.
 - [PDF statements](https://wealthtrunk.app/help/dashboard/pdf-statements/): creating a net worth statement to share with family or an advisor.
 - [Privacy & security](https://wealthtrunk.app/help/data/privacy/): where data is stored, locking the app, and deleting data.
 - [WealthTrunk Pro](https://wealthtrunk.app/help/subscription/wealthtrunk-pro/): what Pro adds and how Family Sharing works.

@@ -48,5 +48,5 @@ The **Alerts** card lists what needs attention, most serious first. Each is a pr
 | **Your current net worth is negative** | Debts exceed assets |
 
 :::note
-A projection is an estimate from steady returns and your assumptions. Real markets vary, so look at how a plan responds to a lower return or higher spending, not only the base case. WealthTrunk doesn't give financial advice.
+A forecast is an estimate from steady returns and your assumptions. Real markets vary, so look at how a plan responds to a lower return or higher spending, not only the base case. WealthTrunk doesn't give financial advice.
 :::

@@ -6,7 +6,7 @@ sidebar:
 ---
 | Tab | What's there |
 | --- | --- |
-| **Dashboard** | Net worth, charts, and projections |
+| **Dashboard** | Net worth, charts, and forecasts |
 | **Accounts** | Assets and liabilities, and recording balances |
 | **Goals** | Net worth, savings, and debt goals |
 | **Scenarios** | [Retirement and life-event plans](/help/scenarios/) |

@@ -49,7 +49,7 @@ Record a balance from anywhere with the iPhone **Action button**, or with **Back
 
 ## Keep balances fresh
 
-An old balance makes your net worth, charts, and projections less accurate. To spot accounts that are behind:
+An old balance makes your net worth, charts, and forecasts less accurate. To spot accounts that are behind:
 
 - **Highlight Stale Accounts** (**Settings → Charts & Lists**): colors the "last updated" date of accounts older than 1 week, 1 month, 6 months (default), or 1 year. Set it to match how often you update.
 - **Sort By → Last Updated** in the Accounts **•••** menu.
