@@ -77,7 +77,7 @@
        the parser, but matching the template keeps the file recognizable. */
     var HEADER = [
         'ID', 'Nickname', 'BankName', 'AccountType', 'TaxStatus', 'IsClosed',
-        'InProjection', 'MonthlyContribution', 'ContributionGrowthRate',
+        'InForecast', 'MonthlyContribution', 'ContributionGrowthRate',
         'ReturnRate', 'LoanRate', 'MonthlyPayment', 'Note', 'CurrentBalance',
         'BalanceDate', 'AccountCurrency', 'LogoDomain', 'Owners'
     ];
@@ -407,7 +407,7 @@
                     AccountType: csvSafe(r.type),
                     TaxStatus: 'None',
                     IsClosed: 'FALSE',
-                    InProjection: 'TRUE',
+                    InForecast: 'TRUE',
                     MonthlyContribution: '0',
                     ContributionGrowthRate: '0',
                     ReturnRate: '0',
